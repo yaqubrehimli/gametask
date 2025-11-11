@@ -1,0 +1,35 @@
+C:\Users\Nicat\Desktop\C#\Bomb Rain\bin\Debug\net8.0-windows\Bomb Rain.exe
+C:\Users\Nicat\Desktop\C#\Bomb Rain\bin\Debug\net8.0-windows\Bomb Rain.deps.json
+C:\Users\Nicat\Desktop\C#\Bomb Rain\bin\Debug\net8.0-windows\Bomb Rain.runtimeconfig.json
+C:\Users\Nicat\Desktop\C#\Bomb Rain\bin\Debug\net8.0-windows\Bomb Rain.dll
+C:\Users\Nicat\Desktop\C#\Bomb Rain\bin\Debug\net8.0-windows\Bomb Rain.pdb
+C:\Users\Nicat\Desktop\C#\Bomb Rain\obj\Debug\net8.0-windows\Bomb_Rain.Form1.resources
+C:\Users\Nicat\Desktop\C#\Bomb Rain\obj\Debug\net8.0-windows\Bomb_Rain.Properties.Resources.resources
+C:\Users\Nicat\Desktop\C#\Bomb Rain\obj\Debug\net8.0-windows\Bomb Rain.csproj.GenerateResource.cache
+C:\Users\Nicat\Desktop\C#\Bomb Rain\obj\Debug\net8.0-windows\Bomb Rain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nicat\Desktop\C#\Bomb Rain\obj\Debug\net8.0-windows\Bomb Rain.AssemblyInfoInputs.cache
+C:\Users\Nicat\Desktop\C#\Bomb Rain\obj\Debug\net8.0-windows\Bomb Rain.AssemblyInfo.cs
+C:\Users\Nicat\Desktop\C#\Bomb Rain\obj\Debug\net8.0-windows\Bomb Rain.csproj.CoreCompileInputs.cache
+C:\Users\Nicat\Desktop\C#\Bomb Rain\obj\Debug\net8.0-windows\Bomb Rain.dll
+C:\Users\Nicat\Desktop\C#\Bomb Rain\obj\Debug\net8.0-windows\refint\Bomb Rain.dll
+C:\Users\Nicat\Desktop\C#\Bomb Rain\obj\Debug\net8.0-windows\Bomb Rain.pdb
+C:\Users\Nicat\Desktop\C#\Bomb Rain\obj\Debug\net8.0-windows\Bomb Rain.genruntimeconfig.cache
+C:\Users\Nicat\Desktop\C#\Bomb Rain\obj\Debug\net8.0-windows\ref\Bomb Rain.dll
+C:\Users\user\Source\Repos\task12_elbrus\bin\Debug\net8.0-windows\Bomb Rain.exe
+C:\Users\user\Source\Repos\task12_elbrus\bin\Debug\net8.0-windows\Bomb Rain.deps.json
+C:\Users\user\Source\Repos\task12_elbrus\bin\Debug\net8.0-windows\Bomb Rain.runtimeconfig.json
+C:\Users\user\Source\Repos\task12_elbrus\bin\Debug\net8.0-windows\Bomb Rain.dll
+C:\Users\user\Source\Repos\task12_elbrus\bin\Debug\net8.0-windows\Bomb Rain.pdb
+C:\Users\user\Source\Repos\task12_elbrus\obj\Debug\net8.0-windows\Bomb_Rain.Form1.resources
+C:\Users\user\Source\Repos\task12_elbrus\obj\Debug\net8.0-windows\Bomb_Rain.Properties.Resources.resources
+C:\Users\user\Source\Repos\task12_elbrus\obj\Debug\net8.0-windows\Bomb Rain.csproj.GenerateResource.cache
+C:\Users\user\Source\Repos\task12_elbrus\obj\Debug\net8.0-windows\Bomb Rain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Source\Repos\task12_elbrus\obj\Debug\net8.0-windows\Bomb Rain.AssemblyInfoInputs.cache
+C:\Users\user\Source\Repos\task12_elbrus\obj\Debug\net8.0-windows\Bomb Rain.AssemblyInfo.cs
+C:\Users\user\Source\Repos\task12_elbrus\obj\Debug\net8.0-windows\Bomb Rain.csproj.CoreCompileInputs.cache
+C:\Users\user\Source\Repos\task12_elbrus\obj\Debug\net8.0-windows\Bomb Rain.sourcelink.json
+C:\Users\user\Source\Repos\task12_elbrus\obj\Debug\net8.0-windows\Bomb Rain.dll
+C:\Users\user\Source\Repos\task12_elbrus\obj\Debug\net8.0-windows\refint\Bomb Rain.dll
+C:\Users\user\Source\Repos\task12_elbrus\obj\Debug\net8.0-windows\Bomb Rain.pdb
+C:\Users\user\Source\Repos\task12_elbrus\obj\Debug\net8.0-windows\Bomb Rain.genruntimeconfig.cache
+C:\Users\user\Source\Repos\task12_elbrus\obj\Debug\net8.0-windows\ref\Bomb Rain.dll
